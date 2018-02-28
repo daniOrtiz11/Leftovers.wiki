@@ -39,7 +39,8 @@ Para llevar a cabo esta aplicación web, se necesitaran una serie de conocimient
 
 Esto aún no lo he descrito, porque estaría bien que nos pusieramos de acuerdo como va a ser la interacción sistema-usuario, y después de eso, además de explicar un poco por encima (que realmente aquí es donde se ve que hace la página en terminos generales), hacer un dibujo/gráfico parecido al que os enseñé en clase, que ahí es donde se ve mejor la interacción.
 
-![GitHub Logo](https://github.com/daniOrtiz11/Leftovers/tree/master/mockups/Base.svg)
+![1º interacción](https://github.com/daniOrtiz11/Leftovers/tree/master/mockups/logo.svg)
+
 Format: ![svg](https://github.com/daniOrtiz11/Leftovers/tree/master/mockups/Base.svg)
 
 ## Referencias
