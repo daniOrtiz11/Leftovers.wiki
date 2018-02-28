@@ -46,7 +46,7 @@ El proyecto consiste en realizar una aplicación web que proporcione a los usuar
  Además, en caso de estar definida la dificultad, la búsqueda será de nuevo exclusiva. En el caso del tiempo, se mostrarán los resultados con un tiempo de preparación menor o igual que el pedido.
 
 
-### Requisitos técnicos
+## Requisitos técnicos
 
 Para llevar a cabo esta aplicación web, se necesitaran una serie de conocimientos con los cuales se tendran que desarrollar:
 * Técnica de Web Scraping: mediante esta técnica se sacarán todas las recetas de determinadas páginas o sitios web, las cuales serán almacenadas posteriormente en la base de datos.
@@ -54,7 +54,7 @@ Para llevar a cabo esta aplicación web, se necesitaran una serie de conocimient
 * Front-end web: se emplearán los lenguajes HTML y CSS para diseñar la parte visible de la aplicación web.
 * Back-end web:  se utilizarán los lenguajes JavaScript y PHP, para realizar todo el proceso de interacción (usuario-sistema-base de datos) y de actualización de los elementos de la página web.
 
-### Interacción
+## Interacción
 
 En los siguientes mockups se especifica una pequeña interacción de como va a funcionar el sistema:
 
