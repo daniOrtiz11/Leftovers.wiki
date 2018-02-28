@@ -42,7 +42,7 @@ Para llevar a cabo esta aplicación web, se necesitaran una serie de conocimient
 
 ### Interacción
 
-En los siguientes mockups se especifica una pequeña interacción de como va a ser 
+En los siguientes mockups se especifica una pequeña interacción de como va a funcionar el sistema:
 ![1º paso](https://github.com/daniOrtiz11/Leftovers/blob/master/mockups/wiki_1.png)
 ![2º paso](https://github.com/daniOrtiz11/Leftovers/blob/master/mockups/wiki_2.png)
 ![3º paso](https://github.com/daniOrtiz11/Leftovers/blob/master/mockups/wiki_3.png)
