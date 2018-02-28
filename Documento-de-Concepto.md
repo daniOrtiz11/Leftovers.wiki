@@ -27,6 +27,8 @@ Este proyecto puede resultar muy interesante, ya que además de aprender nuevas 
 
 El proyecto consiste en realizar una aplicación web que proporcione a los usuarios finales una cantidad grande de recetas para que puedan elaborarlas con los alimentos que introducen manualmente en el sistema.
 
+## Funcionalidades
+
 ### Requisitos técnicos
 
 Para llevar a cabo esta aplicación web, se necesitaran una serie de conocimientos con los cuales se tendran que desarrollar:
