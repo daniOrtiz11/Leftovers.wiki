@@ -43,10 +43,18 @@ Para llevar a cabo esta aplicación web, se necesitaran una serie de conocimient
 ### Interacción
 
 En los siguientes mockups se especifica una pequeña interacción de como va a funcionar el sistema:
+
 ![1º paso](https://github.com/daniOrtiz11/Leftovers/blob/master/mockups/wiki_1.png)
+Se especifican que ingredientes se quieren utilizar.
+
 ![2º paso](https://github.com/daniOrtiz11/Leftovers/blob/master/mockups/wiki_2.png)
+Se escoge la categoría para el plato y si se quiere evitar algún tipo de ingrediente.
+
 ![3º paso](https://github.com/daniOrtiz11/Leftovers/blob/master/mockups/wiki_3.png)
+Se escoge la receta que se quiere elaborar.
+
 ![4º paso](https://github.com/daniOrtiz11/Leftovers/blob/master/mockups/wiki_4.png)
+Aparece la receta junto con su dificultad, el nº de personas,  sus ingredientes y el modo de preparación.
 
 
 ## Referencias
