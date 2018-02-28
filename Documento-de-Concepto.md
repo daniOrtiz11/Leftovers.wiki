@@ -29,8 +29,21 @@ El proyecto consiste en realizar una aplicación web que proporcione a los usuar
 
 ## Funcionalidades
 
-1. Fun1
-2. Fun2
+* Filtrado de recetas por
+  * **Ingredientes**
+    * **Se quieren incluir**. Se pueden incluir los ingredientes que queramos que aparezcan en las recetas buscadas.
+    * **Se quieren evitar**. Se puede indicar que se quiere evitar cierto ingrediente.
+  * **Dificultad**. Se puede realizar un filtrado por la dificultad de la receta, según sea
+    * Fácil
+    * Media
+    * Difícil
+  * **Tiempo**. Se puede filtrar por el tiempo máximo de preparación deseado.
+* **Muestra de las recetas ordenadas**. Las recetas se van a mostrar siguiendo el orden:
+  1. Recetas que sólo tienen los ingredientes buscados.
+  1. Recetas que utilicen los ingredientes buscados y alguno más.
+ En el caso de los ingredientes buscados, se hará un filtrado que muestre aquellas recetas que contienen todos. 
+ Además, en caso de estar definida la dificultad, la búsqueda será de nuevo exclusiva. En el caso del tiempo, se mostrarán los resultados con un tiempo de preparación menor o igual que el pedido.
+
 
 ### Requisitos técnicos
 
