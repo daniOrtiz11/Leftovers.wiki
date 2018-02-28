@@ -45,9 +45,8 @@ Esto aún no lo he descrito, porque estaría bien que nos pusieramos de acuerdo 
 
 ## Referencias
 
-## Referencias
-
 Páginas/App similares
 Yummly - https://www.yummly.com
 Top Cook - http://www.topcook.es
 Cookpad - https://www.cookpad.com/es
+JaviRecetas - https://javirecetas.hola.com/
