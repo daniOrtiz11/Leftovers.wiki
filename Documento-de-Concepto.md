@@ -29,6 +29,9 @@ El proyecto consiste en realizar una aplicación web que proporcione a los usuar
 
 ## Funcionalidades
 
+1. Fun1
+2. Fun2
+
 ### Requisitos técnicos
 
 Para llevar a cabo esta aplicación web, se necesitaran una serie de conocimientos con los cuales se tendran que desarrollar:
