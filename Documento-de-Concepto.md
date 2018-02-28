@@ -44,3 +44,10 @@ Esto aún no lo he descrito, porque estaría bien que nos pusieramos de acuerdo 
 Format: ![svg](https://github.com/daniOrtiz11/Leftovers/tree/master/mockups/Base.svg)
 
 ## Referencias
+
+## Referencias
+
+Páginas/App similares
+Yummly - https://www.yummly.com
+Top Cook - http://www.topcook.es
+Cookpad - https://www.cookpad.com/es
