@@ -41,7 +41,7 @@ Esto aún no lo he descrito, porque estaría bien que nos pusieramos de acuerdo 
 
 ![1º interacción](https://github.com/daniOrtiz11/Leftovers/blob/master/mockups/wiki_1.png)
 
-Format: ![svg](https://github.com/daniOrtiz11/Leftovers/tree/master/mockups/Base.svg)
+
 
 ## Referencias
 
