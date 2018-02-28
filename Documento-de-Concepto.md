@@ -48,7 +48,15 @@ Para llevar a cabo esta aplicación web, se necesitaran una serie de conocimient
 ## Referencias
 
 Páginas/App similares
+
+
 Yummly - https://www.yummly.com
+
+
 Top Cook - http://www.topcook.es
+
+
 Cookpad - https://www.cookpad.com/es
+
+
 JaviRecetas - https://javirecetas.hola.com/
