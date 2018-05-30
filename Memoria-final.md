@@ -133,6 +133,7 @@ Dentro de nuestro proyecto, creemos que los mayores problemas que hemos encontra
 
 ## 5. Futuro
 En caso de que se continuara con el proyecto habría varias líneas abiertas por donde seguir para poder seguir mejorando y ampliando la aplicación de Leftovers.
+
 **Despliegue del servicio**
 El primer paso si se continuara con el proyecto sería el despliegue de la aplicación como servicio a la web. El despliegue pensado debería poder soportar el acceso a algún tipo de sistema operativo (linux sería lo ideal). Esto es debido a que al ser una aplicación realizada con Node.js es posible que por algún fallo el sistema se “caiga” por tanto se debe poder tener acceso a levantarlo de nuevo. Así mismo se debería implementar un “cron” que automáticamente volviera a levantar el servicio si este se cae por algún error no demasiado grave. Además se debe proporcionar espacio suficiente para albergar la base de datos y proporcionar un manejo , aunque sea básico, de esta.
 
