@@ -133,6 +133,9 @@ Dentro de nuestro proyecto, creemos que los mayores problemas que hemos encontra
 
 ## 5. Futuro
 ## 6. Análisis post mortem
+Como análisis post mortem de la aplicación lo primero que tenemos que destacar es que los miembros del equipo nos sentimos satisfechos con el producto resultante final.  Pero por supuesto una vez acabado sí que hubiéramos cambiado detalles del proyecto si tuviéramos que volver a empezar de nuevo. 
+Cómo se nota una de las partes importantes del proyecto es el reconocimiento de de ingredientes a través de fotos para poder obtener las recetas a partir de ellos. Éste debería haber sido el primer punto en el que nos teníamos que haber centrado desde un primer momento. Llevar a cabo  un estudio en profundidad en la primera fase nos podría haber ayudado a adaptar la aplicación a éste reconocimiento y no al revés, como al final ha tenido que hacerse. Ésto, a parte de quitar varios dolores de cabeza a los integrantes, nos podría haber ayudado a realizar las fases siguientes con mucho más perspectiva de lo que se quería y un desarrollo mucho más claro. Aun así, al final el reconocimiento ha quedado bien integrado dentro de la aplicación.
+
 ## 7. Referencias
 * https://www.directoalpaladar.com/
 * https://www.crummy.com/software/BeautifulSoup/bs4/doc/
