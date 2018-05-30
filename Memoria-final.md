@@ -148,9 +148,11 @@ Actualmente los usuarios no quedan reflejados de ninguna manera en la aplicació
 Actualmente la aplicación solo está disponible en castellano, restringida un poco por las recetas e ingredientes que están todos en nuestro idioma. Poder ofrecer el servicio en más idiomas, inglés sobre todo, nos ayudaría a aumentar exponencialmente el número de usuarios que podrían hacer uso de la aplicación. 
 
 **Aumentar las recetas**
+
 Otro paso para el futuro sería aumentar la cantidad de recetas actuales en la base de datos. Aunque la tarea no sería tan sencilla como se parece. Actualmente nos basamos en un algoritmo de scrapy web orientado a una web de recetas en concreto por lo tanto sería necesario la realización de un nuevo algoritmo orientado a las webs más famosas de recetas en la actualidad. 
 
 **Corrección de bugs**
+
 El último paso sería corregir todos los bugs que nos fuéramos encontrando. Es muy probable que la aplicación cuente con algún pequeño bug que se nos haya pasado por alto durante las pruebas y el desarrollo por tanto se debería corregir. Además al aumentar la funcionalidad,  como se explica en los párrafos anteriores, habría que realizar nuevos procesos de prueba etc. A la vez que se van corrigiendo los bugs la aplicación debería de seguir estando activa y levantada, por tanto una metodología DevOps aquí puede encajar muy bien para mantener entornos de la aplicación separados unos de otros.
 
 ## 6. Análisis post mortem
