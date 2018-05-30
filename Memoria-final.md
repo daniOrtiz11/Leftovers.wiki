@@ -76,7 +76,15 @@ Estos aspectos enumerados, derivados de los objetivos del punto anterior, dan lu
 
 ## 4. A fondo
 ### 4.1. ¿Cómo usar nuestro proyecto?
+* Base de datos: aunque para encontrar las recetas se usan algoritmos de scrapy web desde el repositorio de github ya se proporcionar un archivo leftovers_bd.sql con todas las recetas. Sólo necesitamos alguna herramienta donde poder importar la base de datos y además que haga como servidor de la misma. Nosotros hemos apostado por XAMPP, que permite tanto almacenar la base de datos como manejarla en caso de que sea necesaria. 
 
+* Despliegue de aplicación: al estar realizado con Node.js lo primero que tenemos que tener instalado son una versión estable de Node.js y NPM (necesario para la descarga de los módulos y para arrancar la aplicación). una vez hecho nos dirigimos a la carpeta leftovers donde se encuentran los archivos package.json y app.js que son los “main” de la aplicación.  Para arrancar la aplicación bastará estando dentro de ese directorio con la instrucción npm start
+En caso de que nos diera error debido a que los módulos no se encontraran instalados habría que instalar manualmente los módulos de google necesarios (vision y translate) con las siguientes instrucciones:
+npm install --save google-translate-api
+npm install --save @google-cloud/vision
+Una vez solucionado el problema de los módulos volvemos a ejecutar la instrucción de arranque y debería inicializarse sin problema.
+
+* Visualización: actualmente la aplicación corre en localhost en el puerto 3000. Una vez dentro ya deberíamos ver la pantalla de inicio de Leftovers y poder empezar a funcionar.
 ### 4.2. ¿Cómo lo hemos hecho?
 En este apartado, se explica cómo hemos desarrollado el proyecto en cuanto al reparto de tareas y organización.
 
