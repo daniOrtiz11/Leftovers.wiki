@@ -136,6 +136,7 @@ En caso de que se continuara con el proyecto habría varias líneas abiertas por
 **Despliegue del servicio**
 El primer paso si se continuara con el proyecto sería el despliegue de la aplicación como servicio a la web. El despliegue pensado debería poder soportar el acceso a algún tipo de sistema operativo (linux sería lo ideal). Esto es debido a que al ser una aplicación realizada con Node.js es posible que por algún fallo el sistema se “caiga” por tanto se debe poder tener acceso a levantarlo de nuevo. Así mismo se debería implementar un “cron” que automáticamente volviera a levantar el servicio si este se cae por algún error no demasiado grave. Además se debe proporcionar espacio suficiente para albergar la base de datos y proporcionar un manejo , aunque sea básico, de esta.
 **Ampliación de funcionalidad**
+
 1. Mejorar recomendación:
 Actualmente sí que se da una recomendación en la aplicación pero ésta debe mejorar y recomendar en más casos de los que se tratan actualmente. Para ello habría que recolectar datos de la interacción de los usuarios con la aplicación, mejorar los algoritmos de recomendación o basarnos en alguna clasificación (bayesiana por ejemplo). Debería ser capaz de partiendo de una receta poder recomendar otra que esté relacionada aunque no tenga ningún ingrediente en común.
 
